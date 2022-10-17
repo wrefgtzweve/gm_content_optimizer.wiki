@@ -14,7 +14,7 @@ sudo apt update
 sudo apt install sox libsox-fmt-mp3
 ```
 
-### Now, in your `sounds/` dir:
+### Now, in your `sound/` dir:
 ```bash
 # Finds all .wav files and converts them to a 22.05kHz single-channel .mp3 file in the same directory
 # Volume is reduced to 70% to prevent clipping
