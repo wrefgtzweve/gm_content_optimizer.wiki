@@ -3,6 +3,8 @@
 
 It's an efficient and widely supported file format. You suffer a bit of quality loss, but it's usually imperceptible. Especially for sounds you usually use in Garry's Mod (short sounds that are played in the background, like gunshots, reload sounds, button presses, etc.)
 
+**Note:** Looping .mp3 sounds is much trickier (if not impossible?) than .wav files, so it's recommended _not_ to convert any sounds you intend to loop.
+
 # Converting from .wav to .mp3
 If you're working with an addon that already uses `.wav` files, you can run a few commands to convert all of them to optimized `.mp3` files and reduce the overall size by ~20x.
 
