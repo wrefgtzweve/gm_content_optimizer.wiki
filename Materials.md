@@ -1,6 +1,6 @@
 # Texture compression
 
-The majority of file size in addons comes from materials, these consist of a `.vmt` and a `.vmf`. Vmt's take up neglectable space as they're just text, so we'll be looking only at `.vmf` files.
+The majority of file size in addons comes from materials, these consist of a `.vmt` and a `.vmf`. Vmt's take up neglectable space as they're just text, so we'll be looking only at `.vtf` files.
 
 # Downsizing materials
 
