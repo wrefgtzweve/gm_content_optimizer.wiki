@@ -8,6 +8,9 @@ It's an efficient and widely supported file format. You suffer a bit of quality 
 # Converting from .wav to .mp3
 If you're working with an addon that already uses `.wav` files, you can run a few commands to convert all of them to optimized `.mp3` files and reduce the overall size by ~20x.
 
+### We now have a python script for this, it can be found [here](https://github.com/CFC-Servers/gm_addon_optimization_tricks/blob/main/tools/sound-compression/wav-to-mp3.py)
+
+
 This guide was made for Ubuntu, you may have to modify it to work with your system.
 
 ### Prerequisites
