@@ -13,6 +13,8 @@ Simply set the `PATH_TO_DIR` to the folder of your addons materials and select t
 
 There's also [resize_and_compress_singlefile.py](https://github.com/CFC-Servers/gm_addon_optimization_tricks/blob/main/tools/material-compression/resize_and_compress_singlefile.py) to compress a single texture, very useful if you have a texture thats just a single color or for something that isn't important. And there's [resize_png.py](https://github.com/CFC-Servers/gm_addon_optimization_tricks/blob/main/tools/material-compression/resize_png.py) which helps with reducing the size of png's, i personally use this for animated vtf's. I convert them to pngs then resize the pngs and rebuild it as a animated vtf.
 
+All the above tools have been converted over to use the new [CLI](https://github.com/CFC-Servers/gm_addon_optimization_tricks?tab=readme-ov-file#cli-tool)
+
 Sources used:
 * https://developer.valvesoftware.com/wiki/Material --VMT/VTF Information
 * https://github.com/HaodongMo/ARC-9-Standard-Weapons/tree/main/tools --Source of the python script
